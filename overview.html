@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/overview.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href="imges/surgery-room.png" type="image/x-icon">
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+      rel="stylesheet">
+    <title>profile</title>
+  </head>
+  <body>  
+  
+  
+   
+   <nav class="navbar navbar-expand-lg bg-white border-bottom " data-bs-theme="white">
+    <div class="container-fluid ">
+        <a class="navbar-brand" href="#">
+            <img src="imges/home-img/nav-imge.svg" alt="Bootstrap" width="250" height="35">
+        </a>
+        
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fs-5">
+                <li class="nav-item px-3">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown px-3">
+                    <a class="nav-link dropdown-toggle text-info" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Doctors
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item px-3">
+                    <a class="nav-link" href="setting.html">profile</a>
+                </li>
+                <li class="nav-item px-3">
+                    <a class="nav-link" href="Dashboard.html">Dashboard</a>
+                </li>
+            </ul>
+            
+            <div class="d-flex gap-3 align-items-center me-3">
+                <a href="#" class="btn btn-lg text-dark p-0" aria-label="Search">
+                    <i class="fas fa-search search-icon fs-5"></i> 
+                </a>
+                
+                <a href="#" class="btn rounded-circle icon-btn settings-icon" aria-label="Settings">
+                    <i class="fas icon-wrapper pt-1 fa-cog"></i>
+                </a>
+                
+                <a href="#" class="btn rounded-circle icon-btn notification-icon red-dot" aria-label="Notifications">
+                    <i class="far icon-wrapper pt-1 fa-bell"></i>
+                </a>
+                
+                <a href="#" class="btn rounded-circle icon-btn chat-icon green-dot" aria-label="Messages">
+                    <i class="far icon-wrapper pt-1 fa-comment-alt"></i>
+                </a>
+                
+                <a href="#" class="btn rounded-circle icon-btn cart-icon purple-dot" aria-label="Shopping Cart">
+                    <i class="fas icon-wrapper pt-1 fa-shopping-cart"></i>
+                </a>
+                
+                <a href="#" class="profile-img-link" aria-label="User Profile">
+                    <img src="imges/home-img/doctor-card-2.jpg" alt="Doctor profile picture" class="rounded-circle" style="width: 40px; height: 40px; object-fit: cover;">
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+<div class="offcanvas bg-primary text-white offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Navigation Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+   <div class="offcanvas-body">
+    
+    <ul class="navbar-nav flex-grow-1 pe-3 fs-5">
+        
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-link text-info" href="overview.html">Doctors</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-link" href="setting.html">profile</a>
+        </li>
+        
+     
+        
+        <li class="nav-item">
+            <a class="nav-link" href="Dashboard.html">Dashboard</a>
+        </li>
+    </ul>
+    
+    <hr class="dropdown-divider my-3">
+    
+    <h6 class="offcanvas-subtitle mb-2 text-muted fs-6">Utilities</h6>
+    
+    <div class="d-flex flex-column gap-3 fs-6">
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="Search">
+            <i class="fas fa-search me-3"></i> Search
+        </a>
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="Settings">
+            <i class="fas fa-cog me-3"></i> Settings
+        </a>
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="Notifications">
+            <i class="far fa-bell me-3"></i> Notifications <span class="badge bg-danger ms-auto">4</span>
+        </a>
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="Messages">
+            <i class="far fa-comment-alt me-3"></i> Messages <span class="badge bg-success ms-auto">2</span>
+        </a>
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="Shopping Cart">
+            <i class="fas fa-shopping-cart me-3"></i> Shopping Cart <span class="badge bg-primary ms-auto">3</span>
+        </a>
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="User Profile">
+            <img src="imges/home-img/doctor-card-2.jpg" alt="Doctor profile picture" class="rounded-circle me-3" width="30" height="30" style="object-fit: cover;"> Profile
+        </a>
+    </div>
+</div>
+</div>
+
+
+    <div class="hero-page text-center ">
+      <div class="p-2">
+        
+      <p class="fw-light ">
+ <i class="fa-solid fa-house text-primary me-2"></i> > <span class="me-2 ms-2"> Doctor</span> > 
+<span class="ms-2">Doctor Profile</span></p>
+      <h3  class="fw-bold ">Doctor Profile</h3 >
+
+      </div>
+
+    </div>
+
+ <section class="doctor-header-block py-5">
+    <div class="container">
+        
+        <div class="card  p-4 border-1 shadow-sm doctor-profile-card">
+            <div class="row  justify-content-between">
+                
+                <div class="col-lg-8 col-md-7">
+                    <div class="d-flex  align-items-start">
+                        
+                        <img src="imges/overview-img/doctor phto.jpg" alt="Dr. Darren Elder" class="img-fluid rounded-3 me-4  w-25">
+                        
+                        <div>
+                            <h4 class="fw-bold mb-1">Dr. Darren Elder</h4>
+                            <p class="text-muted small mb-2">BDS, MDS - Oral & Maxillofacial Surgery</p>
+                            
+                            <div class="d-flex align-items-center mb-1">
+                                <i class="fas fa-tooth text-info me-1"></i> 
+                                <span class="text-info small fw-medium">Dentist</span>
+                            </div>
+                            
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="text-warning me-1">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </span>
+                                <span class="text-muted small fw-medium">(35)</span>
+                            </div>
+                            
+                            <p class="text-muted small mb-3">
+                                <i class="fas fa-map-marker-alt me-1"></i> Newyork, USA -
+                            </p>
+                            
+                            <div class="d-flex flex-wrap gallery-thumbnails mb-3">
+                                <img src="imges/overview-img/under doctor photo1.jpg" alt="Clinic photo thumbnail" class="imgThumbnail ">
+                                <img src="imges/overview-img/under doctor photo2.jpg" alt="Clinic photo thumbnail" class="imgThumbnail">
+                                <img src="imges/overview-img/under doctor photo3.jpg" alt="Clinic photo thumbnail" class="imgThumbnail">
+                                <img src="imges/overview-img/under doctor photo3.jpg" alt="Clinic photo thumbnail" class="imgThumbnail">
+                            </div>
+                            
+                            <div class="d-flex flex-wrap">
+                                <span class="badge bg-light text-dark border me-2 small p-2 service-badge">Dental Fillings</span>
+                                <span class="badge bg-light text-dark border me-2 small p-2 service-badge">Teeth Whitening</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-5 ">
+                    <div class="d-flex flex-column align-items-start h-100 justify-content-between">
+                        
+                        <ul class="list-unstyled small mb-3 text-muted">
+                            <li class="mb-1 fw-bold fs-6 "><i class="fas fa-thumbs-up me-2  "></i> 99%</li>
+                            <li class="mb-1 fw-bold fs-6 "><i class="fas fa-comment-dots me-2 "></i> 35 Feedback</li>
+                            <li class="mb-1 fw-bold  fs-6"><i class="fas fa-map-marker-alt me-2 "></i> Newyork, USA</li>
+                            <li class="mb-1 fw-bold  fs-6"><i class="fas fa-sack-dollar me-2 "></i> $100 per hour</li>
+                        </ul>
+                        
+                        <div class="d-flex flex-column align-items-end mb-4">
+                            <div class="d-flex mb-3">
+                                <a href="#" class="btn btn-outline-secondary rounded-circle border-0  text-dark icon-action me-2" aria-label="Save"><i class="far fa-bookmark"></i></a>
+                               
+                                <a href="#" class="btn btn-outline-secondary rounded-circle border-0 text-dark  icon-action me-2" aria-label="Chat"><i class="far fa-comment-alt"></i></a>
+                               
+                                <a href="#" class="btn btn-outline-secondary rounded-circle border-0  text-dark icon-action" aria-label="Call"><i class="fas fa-phone-alt"></i></a>
+                            </div>
+                            <a href="#" class="align-self-start btn btn-outline-secondary rounded-circle border-0 text-dark  icon-action" aria-label="Video Call"><i class="fas fa-video"></i></a>
+                        </div>
+                        
+                        <a href="#" class="btn btn-primary btn-lg text-center rounded rounded-5  mt-auto">Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+
+
+
+
+
+<section class="profile-tabs-section py-4">
+    <div class="container border border-1">
+        <div class="profile-tabs-nav mb-4">
+            <ul class="nav nav-tabs w-100  d-flex justify-content-around" id="profileTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active fw-bold" id="overview-tab" data-bs-toggle="tab" data-bs-target="#overview" type="button" role="tab" aria-controls="overview" aria-selected="true">Overview</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link  fw-bold text-dark" id="locations-tab" data-bs-toggle="tab" data-bs-target="#locations" type="button" role="tab" aria-controls="locations" aria-selected="false">Locations</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link  fw-bold text-dark" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button" role="tab" aria-controls="reviews" aria-selected="false">Reviews</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link  fw-bold text-dark" id="business-tab" data-bs-toggle="tab" data-bs-target="#business" type="button" role="tab" aria-controls="business" aria-selected="false">Business Hours</button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content profile-tab-content card p-4 border-0 shadow-sm" id="profileTabContent">
+            
+            <div class="tab-pane fade show active" id="overview" role="tabpanel" aria-labelledby="overview-tab">
+                <h5 class="fw-semibold text-dark mb-3">About Me</h5>
+                <p class="text-muted  mb-4 w-75">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </p>
+
+                <h5 class="fw-semibold text-dark mb-3">Education</h5>
+                <ul class="list-unstyled timeline-list mb-4">
+                    <li class="timeline-item mb-3">
+                        <p class="fw-semibold mb-0">American Dental Medical University</p>
+                        <p class="text-muted  mb-0">BDS</p>
+                        <p class="text-muted ">1998 - 2003</p>
+                    </li>
+                    <li class="timeline-item mb-3">
+                        <p class="fw-semibold mb-0">American Dental Medical University</p>
+                        <p class="text-muted  mb-0">MDS</p>
+                        <p class="text-muted ">2006 - 2008</p>
+                    </li>
+                </ul>
+
+                <h5 class="fw-semibold text-dark mb-3">Work & Experience</h5>
+                <ul class="list-unstyled timeline-list mb-4">
+                    <li class="timeline-item mb-3">
+                        <p class="fw-semibold mb-0">Glowing Smiles Family Dental Clinic</p>
+                        <p class="text-muted ">2010 - Present (5 years)</p>
+                    </li>
+                    <li class="timeline-item mb-3">
+                        <p class="fw-semibold mb-0">Comfort Care Dental Clinic</p>
+                        <p class="text-muted ">2007 - 2010 (3 years)</p>
+                    </li>
+                    <li class="timeline-item mb-3">
+                        <p class="fw-semibold mb-0">Dream Smile Dental Practice</p>
+                        <p class="text-muted ">2005 - 2007 (2 years)</p>
+                    </li>
+                </ul>
+
+                <h5 class="fw-semibold text-dark mb-3">Awards</h5>
+                <ul class="list-unstyled timeline-list mb-4">
+                    <li class="timeline-item mb-3">
+                        <p class="fw-semibold mb-0 text-primary ">July 2019</p>
+                        <p class="fw-semibold mb-0">Humanitarian Award</p>
+                        <p class="text-muted ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin a ipsum tellus. Interdum et malesuada fames ac ante ipsum primis in faucibus.</p>
+                    </li>
+                    <li class="timeline-item mb-3">
+                        <p class="fw-semibold mb-0 text-primary ">March 2011</p>
+                        <p class="fw-semibold mb-0">Certificate for International Volunteer Service</p>
+                        <p class="text-muted ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin a ipsum tellus. Interdum et malesuada fames ac ante ipsum primis in faucibus.</p>
+                    </li>
+                    <li class="timeline-item mb-3">
+                        <p class="fw-semibold mb-0 text-primary ">May 2008</p>
+                        <p class="fw-semibold mb-0">The Dental Professional of The Year Award</p>
+                        <p class="text-muted ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin a ipsum tellus. Interdum et malesuada fames ac ante ipsum primis in faucibus.</p>
+                    </li>
+                </ul>
+                
+                <div class="row">
+                    <div class="col-lg-6 mb-4">
+                        <h5 class="fw-bold mb-3">Services</h5>
+<div class="row row-cols-md-3 row-cols-lg-3 g-2 mb-4">
+    
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-primary"></i>
+            <span>Tooth cleaning</span>
+        </span>
+    </div>
+    
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-secondary"></i>
+            <span>Root Canal Therapy</span>
+        </span>
+    </div>
+    
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-secondary"></i>
+            <span>Implants</span>
+        </span>
+    </div>
+    
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-primary"></i>
+            <span>Composite Bonding</span>
+        </span>
+    </div>
+    
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-secondary"></i>
+            <span>Fissure Sealants</span>
+        </span>
+    </div>
+    
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-secondary"></i>
+            <span>Surgical Extractions</span>
+        </span>
+    </div>
+    
+</div>
+
+
+
+<h5 class="fw-bold mb-3">Specializations</h5>
+<div class="row row-cols-md-3 row-cols-lg-3 g-2">
+    
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-primary"></i>
+            <span>Orthodontist</span>
+        </span>
+    </div>
+    
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-secondary"></i>
+            <span>Dental Care</span>
+        </span>
+    </div>
+    
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-secondary"></i>
+            <span>Oral and Maxillofacial Surgery</span>
+        </span>
+    </div>
+
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-secondary"></i>
+            <span>Periodontist</span>
+        </span>
+    </div>
+
+    <div class="col mb-1">
+        <span class="d-flex align-items-start">
+            <i class="fas fa-arrow-right me-2 mt-1 text-secondary"></i>
+            <span>Prosthodontics</span>
+        </span>
+    </div>
+
+    <div class="col"></div>
+
+</div>
+                    </div>
+                    
+                </div>
+
+            </div>
+            
+            <div class="tab-pane fade" id="locations" role="tabpanel" aria-labelledby="locations-tab">
+                <div class="location-item p-3 border-bottom mb-3">
+                    <div class="d-flex justify-content-between p-3 border border-1 align-items-start">
+                        <div class="align-self-start">
+                            <h6 class="fw-semibold mb-0">Smile Cute Dental Care Center</h6>
+                            <p class="text-muted  mb-1">MDS - Periodontology and Oral Implantology, BDS</p>
+                            <div class="text-warning  mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (4)
+                            </div>
+                            <p class="text-muted  mb-2">
+                                <i class="fas fa-map-marker-alt me-1"></i> 2286 Sundown Lane, Austin, Texas 78756, USA
+                            </p>
+                            <a href="#" class=" text-primary text-decoration-none d-block mb-3">Get Directions</a>
+                            <div class="d-flex gallery-thumbnails">
+                                <img src="imges/overview-img/under doctor photo1.jpg" alt="Clinic photo" class=" rounded rounded-2 me-2 gallery-thumb">
+                                <img src="imges/overview-img/under doctor photo2.jpg" alt="Clinic photo" class=" rounded rounded-2 me-2 gallery-thumb">
+                                <img src="imges/overview-img/under doctor photo3.jpg" alt="Clinic photo" class=" rounded rounded-2 me-2 gallery-thumb">
+                                <img src="imges/overview-img/under doctor photo4.jpg" alt="Clinic photo" class=" rounded rounded-2 me-2 gallery-thumb">
+                            </div>
+                        </div>
+                        <div class="">
+                            <p class=" fw-semibold  mb-1">Mon - Sat</p>
+                            <p class="  mb-1">10:00 AM - 2:00 PM</p>
+                            <p class="  mb-3">4:00 PM - 9:00 PM</p>
+                            <p class=" fw-semibold  mb-1">Sun</p>
+                            <p class=" ">10:00 AM - 3:00 PM</p>
+                        </div>
+                        <div>
+                            <p class="fw-semibold fs-4 mb-1">$250</p>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-item p-3">
+                    <div class="d-flex justify-content-between p-3 border border-1 align-items-start">
+                        <div>
+                            <h6 class="fw-semibold mb-0">The Family Dentistry Clinic</h6>
+                            <p class="text-muted  mb-1">MDS - Periodontology and Oral Implantology, BDS</p>
+                            <div class="text-warning  mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (4)
+                            </div>
+                            <p class="text-muted  mb-2">
+                                <i class="fas fa-map-marker-alt me-1"></i> 2662 University Street, Seattle, Texas Washington, 98105
+                            </p>
+                            <a href="#" class=" text-primary text-decoration-none d-block mb-3">Get Directions</a>
+                            <div class="d-flex gallery-thumbnails">
+                                <img src="imges/overview-img/under doctor photo1.jpg" alt="Clinic photo" class=" rounded rounded-2 me-2 gallery-thumb">
+                                <img src="imges/overview-img/under doctor photo2.jpg" alt="Clinic photo" class=" rounded rounded-2 me-2 gallery-thumb">
+                                <img src="imges/overview-img/under doctor photo3.jpg" alt="Clinic photo" class=" rounded rounded-2 me-2 gallery-thumb">
+                                <img src="imges/overview-img/under doctor photo4.jpg" alt="Clinic photo" class=" rounded rounded-2 me-2 gallery-thumb">
+                            </div>
+                        </div>
+                        <div class="">
+                            <p class="  fw-semibold mb-1">Tue - Fri</p>
+                            <p class="  mb-1">11:00 AM - 1:00 PM</p>
+                            <p class="  mb-3">6:00 PM - 11:00 PM</p>
+                            <p class=" fw-semibold  mb-1">Sat - Sun</p>
+                            <p class=" ">8:00 AM - 10:00 AM</p>
+                            <p class=" ">3:00 PM - 7:00 PM</p>
+                        </div>
+                        <div>
+                            <p class="fw-semibold fs-4 mb-1">$350</p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-pane fade" id="reviews" role="tabpanel" aria-labelledby="reviews-tab">
+                
+                <ul class="list-unstyled review-list mb-5">
+                    <li class="d-flex mb-4 border-bottom pb-3">
+                        <img src="imges/overview-img/under doctor photo1.jpg" alt="Reviewer" class="review-imge rounded-circle me-3" >
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <p class="fw-semibold mb-0">Richard Wilson</p>
+                                    <p class=" small mb-1">Reviewed 2 Days ago</p>
+                                </div>
+                                <div class="text-warning small">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                            <p class="text-primary small mb-2"><i class="fas fa-thumbs-up me-1"></i> I recommend the doctor</p>
+                            <p class="text-muted small mb-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+                            <div class="d-flex justify-content-between align-items-center small text-muted">
+                                <a href="#" class="text-primary text-decoration-none"><i class="fas fa-reply me-1"></i> Reply</a>
+                                <div>
+                                    <span>Recommend?</span>
+                                    <button class="btn btn-sm btn-outline-success  ms-2 me-1">Yes</button>
+                                    <button class="btn btn-sm btn-outline-danger">No</button>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    
+                    <li class="d-flex mb-4 border-bottom pb-3">
+                        <img src="imges/overview-img/under doctor photo2.jpg" alt="Reviewer" class="review-imge rounded-circle me-3">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <p class="fw-bold mb-0">Charlene Reed</p>
+                                    <p class="text-muted small mb-1">Reviewed 3 Days ago</p>
+                                </div>
+                                <div class="text-warning small">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <p class="text-muted small mb-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+                            <div class="d-flex justify-content-between align-items-center small text-muted">
+                                <a href="#" class="text-primary text-decoration-none"><i class="fas fa-reply me-1"></i> Reply</a>
+                                <div>
+                                    <span>Recommend?</span>
+                                    <button class="btn btn-sm btn-outline-success  ms-2 me-1">Yes</button>
+                                    <button class="btn btn-sm btn-outline-danger">No</button>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    
+                    <li class="d-flex mb-4 pb-3">
+                        <img src="imges/overview-img/under doctor photo3.jpg" alt="Reviewer" class="review-imge rounded-circle me-3" ">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <p class="fw-bold mb-0">Travis Trimble</p>
+                                    <p class="text-muted small mb-1">Reviewed 8 Days ago</p>
+                                </div>
+                                <div class="text-warning small">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                                </div>
+                            </div>
+                            <p class="text-muted small mb-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+                            <div class="d-flex justify-content-between align-items-center small text-muted">
+                                <a href="#" class="text-primary text-decoration-none"><i class="fas fa-reply me-1"></i> Reply</a>
+                                <div>
+                                    <span>Recommend?</span>
+                                    <button class="btn btn-sm btn-outline-success  ms-2 me-1">Yes</button>
+                                    <button class="btn btn-sm btn-outline-danger">No</button>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                
+                <div class="text-center mb-5">
+                    <button class="btn btn-primary text-white fw-bold">Show all feedback (167)</button>
+                </div>
+
+                <h5 class="fw-bold text-dark mb-3">Write a review for Dr. Darren Elder</h5>
+                <p class="text-muted small">Review</p>
+                <div class="text-warning small mb-3">
+                    <i class="far fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="reviewTitle" class="form-label small">Title of your review</label>
+                    <input type="text" class="form-control" id="reviewTitle" placeholder="If you could say it in one sentence, what would you say?">
+                </div>
+                
+                <div class="mb-3">
+                    <label for="reviewText" class="form-label small">Your review</label>
+                    <textarea class="form-control" id="reviewText" rows="5"></textarea>
+                    <p class="text-muted small text-end mt-1">150 characters remaining</p>
+                </div>
+                
+                <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" value="" id="acceptTerms">
+                    <label class="form-check-label small" for="acceptTerms">
+                        I have read and accept <a href="#">Terms & Conditions</a>
+                    </label>
+                </div>
+                
+                <button class="btn btn-primary fw-bold">Add Review</button>
+
+            </div>
+
+            <div class="tab-pane fade " id="business" role="tabpanel" aria-labelledby="business-tab">
+                <div class="row justify-content-center">
+                    <div class="business-hours-content  col-lg-6  "  >
+                    <div class="d-flex justify-content-between p-2 border-bottom fw-bold text-dark">
+                        <span class="">Today</span>
+                        <div class="text-end">
+                            <span class="text-success small me-2">Open Now</span>
+                            
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between p-2 border-bottom text-muted small mb-3">
+                        <span>5 Nov 2019</span>
+                        <span>07:00 AM - 09:00 PM</span>
+                    </div>
+
+                    <div class="d-flex justify-content-between p-2 border-bottom text-muted">
+                        <span>Monday</span>
+                        <span>07:00 AM - 09:00 PM</span>
+                    </div>
+                    <div class="d-flex justify-content-between p-2 border-bottom text-muted">
+                        <span>Tuesday</span>
+                        <span>07:00 AM - 09:00 PM</span>
+                    </div>
+                    <div class="d-flex justify-content-between p-2 border-bottom text-muted">
+                        <span>Wednesday</span>
+                        <span>07:00 AM - 09:00 PM</span>
+                    </div>
+                    <div class="d-flex justify-content-between p-2 border-bottom text-muted">
+                        <span>Thursday</span>
+                        <span>07:00 AM - 09:00 PM</span>
+                    </div>
+                    <div class="d-flex justify-content-between p-2 border-bottom text-muted">
+                        <span>Friday</span>
+                        <span>07:00 AM - 09:00 PM</span>
+                    </div>
+                    <div class="d-flex justify-content-between p-2 border-bottom text-muted">
+                        <span>Saturday</span>
+                        <span>07:00 AM - 09:00 PM</span>
+                    </div>
+                    <div class="d-flex justify-content-between p-2 border-bottom text-muted">
+                        <span>Sunday</span>
+                        <span class="text-danger">Closed</span>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<footer class="bg-light pt-5 pb-0">
+    <div class="container">
+        <div class="row pb-4">
+            
+            <div class="col-6 col-md-4 col-lg-2 mb-4">
+                <h6 class="fw-bold mb-3 text-dark">Company</h6>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">About</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Features</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Works</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Careers</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Locations</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-2 mb-4">
+                <h6 class="fw-bold mb-3 text-dark">Treatments</h6>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Dental</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Cardiac</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Spinal Cord</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Hair Growth</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Anemia & Disorder</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-2 mb-4">
+                <h6 class="fw-bold mb-3 text-dark">Specialties</h6>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Transplant</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Cardiologist</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Oncology</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Pediatrics</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Gynaecology</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 mb-4">
+                <h6 class="fw-bold mb-3 text-dark">Utilites</h6>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Pricing</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Contact</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Request A Quote</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Premium Membership</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Integrations</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-12 col-md-8 col-lg-4 mb-4">
+                
+                <h6 class="fw-bold mb-3 text-dark">Newsletter</h6>
+                <p class="small text-muted mb-3">Subscribe & Stay Updated from the Doccure</p>
+                <div class="input-group mb-4 ">
+                    <input type="email" class="p-1 form-control" placeholder="Enter Email Address" aria-label="Enter Email Address">
+                    <button class="me-1 btn btn-info text-white" type="button" id="button-addon2"> <span><i class="fa-brands fa-twitter me-2 "></i></span> Send</button>
+                </div>
+                
+                <h6 class="fw-bold mb-3 text-dark">Connect With Us</h6>
+                <div class="d-flex social-icons">
+                    <a href="#" class="btn btn-outline-dark  rounded-circle me-2  d-flex justify-content-center align-items-center p-2" ><i class="fab fa-facebook-f text-secondary"></i></a>
+                    <a href="#" class="btn btn-outline-dark  rounded-circle me-2  d-flex justify-content-center align-items-center p-2" ><i class="fab fa-twitter text-secondary"></i></a>
+                    <a href="#" class="btn btn-outline-dark  rounded-circle me-2  d-flex justify-content-center align-items-center p-2" ><i class="fab fa-instagram text-secondary"></i></a>
+                    <a href="#" class="btn btn-outline-dark  rounded-circle me-2  d-flex justify-content-center align-items-center p-2" ><i class="fab fa-linkedin-in text-secondary"></i></a>
+                    <a href="#" class="btn btn-outline-dark  rounded-circle me-2  d-flex justify-content-center align-items-center p-2" ><i class="fab fa-pinterest-p text-secondary"></i></a>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="bg-info-subtle mt-4 pt-3 pb-3"> 
+        <div class="container d-flex justify-content-between align-items-center flex-wrap">
+            <p class="text-muted mb-0">Copyright © 2025 Doccure. All Rights Reserved</p>
+            <div class="d-flex flex-wrap  text-muted align-items-center">
+                <span class="me-3">Legal Notice <i class="fa-solid fa-circle-dot text-primary m-2"></i>  Privacy Policy <i class="fa-solid fa-circle-dot text-primary m-2"></i> Refund Policy <i class="fa-solid fa-circle-dot text-primary m-2"></i></span>
+            </div>
+            <div>
+            <img src="imges/overview-img/visa (2).svg" alt="Payment Methods" class="img-fluid" >
+            <img src="imges/overview-img/visa.svg" alt="Payment Methods" class="img-fluid" >
+            <img src="imges/overview-img/visa3.svg" alt="Payment Methods" class="img-fluid" >
+            <img src="imges/overview-img/visa4.svg" alt="Payment Methods" class="img-fluid" >
+            <img src="imges/overview-img/visa5.svg" alt="Payment Methods" class="img-fluid" >
+            <img src="imges/overview-img/visa6.svg" alt="Payment Methods" class="img-fluid" >
+
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+    <script src="js/bootstrap.bundle.js"></script>
+  </body>
+</html>

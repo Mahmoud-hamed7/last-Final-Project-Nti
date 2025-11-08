@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href="imges/surgery-room.png" type="image/x-icon">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-tagsinput/0.8.0/bootstrap-tagsinput.css"/>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+      rel="stylesheet">
+    <title>setiing</title>
+  </head>
+  <body>
+
+    
+  <nav class="navbar navbar-expand-lg bg-white border-bottom " data-bs-theme="white">
+    <div class="container-fluid ">
+        <a class="navbar-brand" href="#">
+            <img src="imges/home-img/nav-imge.svg" alt="Bootstrap" width="250" height="35">
+        </a>
+        
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fs-5">
+               
+                <li class="nav-item px-3">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item px-3">
+                    <a class="nav-link" href="overview.html">Doctors</a>
+                </li>
+
+                <li class="nav-item dropdown px-3">
+                    <a class="nav-link dropdown-toggle text-info" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        profiles
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item px-3">
+                    <a class="nav-link" href="Dashboard.html">Dashboard</a>
+                </li>
+            </ul>
+            
+            <div class="d-flex gap-3 align-items-center me-3">
+                <a href="#" class="btn btn-lg text-dark p-0" aria-label="Search">
+                    <i class="fas fa-search search-icon fs-5"></i> 
+                </a>
+                
+                <a href="#" class="btn rounded-circle icon-btn settings-icon" aria-label="Settings">
+                    <i class="fas icon-wrapper pt-1 fa-cog"></i>
+                </a>
+                
+                <a href="#" class="btn rounded-circle icon-btn notification-icon red-dot" aria-label="Notifications">
+                    <i class="far icon-wrapper pt-1 fa-bell"></i>
+                </a>
+                
+                <a href="#" class="btn rounded-circle icon-btn chat-icon green-dot" aria-label="Messages">
+                    <i class="far icon-wrapper pt-1 fa-comment-alt"></i>
+                </a>
+                
+                <a href="#" class="btn rounded-circle icon-btn cart-icon purple-dot" aria-label="Shopping Cart">
+                    <i class="fas icon-wrapper pt-1 fa-shopping-cart"></i>
+                </a>
+                
+                <a href="#" class="profile-img-link" aria-label="User Profile">
+                    <img src="imges/home-img/doctor-card-2.jpg" alt="Doctor profile picture" class="rounded-circle" style="width: 40px; height: 40px; object-fit: cover;">
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="offcanvas bg-primary text-white offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Navigation Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+   <div class="offcanvas-body">
+    
+    <ul class="navbar-nav flex-grow-1 pe-3 fs-5">
+        
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-link text-info" href="overview.html">Doctors</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-link" href="setting.html">profile</a>
+        </li>
+        
+     
+        
+        <li class="nav-item">
+            <a class="nav-link" href="Dashboard.html">Dashboard</a>
+        </li>
+    </ul>
+    
+    <hr class="dropdown-divider my-3">
+    
+    <h6 class="offcanvas-subtitle mb-2 text-muted fs-6">Utilities</h6>
+    
+    <div class="d-flex flex-column gap-3 fs-6">
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="Search">
+            <i class="fas fa-search me-3"></i> Search
+        </a>
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="Settings">
+            <i class="fas fa-cog me-3"></i> Settings
+        </a>
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="Notifications">
+            <i class="far fa-bell me-3"></i> Notifications <span class="badge bg-danger ms-auto">4</span>
+        </a>
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="Messages">
+            <i class="far fa-comment-alt me-3"></i> Messages <span class="badge bg-success ms-auto">2</span>
+        </a>
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="Shopping Cart">
+            <i class="fas fa-shopping-cart me-3"></i> Shopping Cart <span class="badge bg-primary ms-auto">3</span>
+        </a>
+        <a href="#" class="btn btn-light d-flex align-items-center justify-content-start" aria-label="User Profile">
+            <img src="imges/home-img/doctor-card-2.jpg" alt="Doctor profile picture" class="rounded-circle me-3" width="30" height="30" style="object-fit: cover;"> Profile
+        </a>
+    </div>
+</div>
+</div>
+
+    <div class="hero-page text-center ">
+      <div class="p-2">
+        
+      <p class="fw-light ">
+  <p class="fw-light ">
+ <i class="fa-solid fa-house text-primary me-2"></i> > <span class="me-2 ms-2"> Doctor</span> > 
+<span class="ms-2">Doctor Profile</span></p>
+      <h3  class="fw-bold ">Doctor Profile</h3 >
+
+      </div>
+
+    </div>
+
+
+<section class="doctor-profile-settings py-5 bg-light">
+    <div class="container">
+        <div class="row g-4">
+            
+             <div class="col-lg-4 col-xl-3">
+                <div class="profile-sidebar-card  card border-0 shadow-sm h-100 position-relative">
+    
+    <div class="card-header-blue-bg">
+        </div>
+    
+    <div class="doctor-photo-wrapper mt-3   ">
+        <img src="imges/profilte-img/left-nav-imge.jpg" alt="Dr Edalin Hondry profile image" class="img-fluid rounded-circle profile-photo-lg border border-4 border-white">
+        <span class="verified-badge"><i class="fas fa-check-circle"></i></span>
+    </div>
+
+    <div class="card-body-white bgd  text-center pt-5 mt-3"> 
+        <h5 class="card-title fw-semibold fs-5 mb-0 text-dark">Dr Edalin Hondry</h5>
+        <p class="small text-muted mb-2">BDS, MDS - Oral & Maxillofacial Surgery</p>
+        <span class="doctor-profession-badge badge bg-light text-secondary rounded-pill fw-normal d-inline-flex align-items-center mb-4">
+            <span class="dot me-2"></span> Dentist
+        </span>
+    </div>
+
+    <div class="p-3 border-bottom">
+        <label class="form-label small fw-bold text-dark mb-1">Availability *</label>
+        <select class="form-select form-select-sm" aria-label="Availability status">
+            <option selected>I am Available Now</option>
+            <option value="1">Not Available</option>
+        </select>
+    </div>
+    <div class="card-body p-0">
+        <ul class="list-group list-group-flush doctor-nav-links small">
+            <li class="list-group-item  "><a href="#" class="text-decoration-none text-dark d-flex  align-items-center"> <span class="me-2"><i class="fas fa-th-large"></i></span> Dashboard</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark d-flex align-items-center"><span class="me-2"><i class="far fa-envelope-open"></i></span> Requests <span class="badge bg-warning rounded-pill"></span></a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span><i class="far fa-calendar-alt me-2"></i></span> Appointments</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span class="me-2"><i class="far fa-clock"></i></span> Available Timings</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span><i class="far fa-user"></i></span> My Patients</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span><i class="far fa-star"></i></span> Specialties & Services</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span class="me-2" ><i class="far fa-comment-dots"></i>  Reviews</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span class="me-2" ><i class="far fa-wallet"></i></i></span> Accounts</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span class="me-2" ><i class="fas fa-file-invoice-dollar"></i></span> Invoices</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span class="me-2" ><i class="fas fa-cog"></i></span> Payout Settings</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark d-flex align-items-center"><span class="me-2" ><i class="far fa-comment-alt"></i></span> Message <span class="badge bg-warning rounded-pill"></span></a></li>
+            <li class="list-group-item active-link-bg bg-primary  fw-bold  ">
+                <a href="#" class="text-decoration-none text-white  d-block"><span class="me-2"><i class="fas fa-user-cog"></i></span> Profile Settings</a>
+            </li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span class="me-2" ><i class="fas fa-share-alt"></i></span> Social Media</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span class="me-2" ><i class="fas fa-lock-open"></i></span> Change Password</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark"><span class="me-2" ><i class="fas fa-sign-out-alt"></i></span> Logout</a></li>
+        </ul>
+    </div>
+</div>
+            </div>
+            
+            <div class="col-lg-8 col-xl-9">
+                <div class="card profile-content-card border-0 shadow-sm h-100">
+                    
+                    <div class="card-header bg-white border-bottom p-0">
+                        <ul class="nav nav-tabs profile-tabs border-0" id="profileTabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active fw-bold text-primary" id="basic-tab" data-bs-toggle="tab" data-bs-target="#basic-details" type="button" role="tab" aria-controls="basic-details" aria-selected="true">Basic Details</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link text-secondary" id="experience-tab" data-bs-toggle="tab" data-bs-target="#experience" type="button" role="tab" aria-controls="experience" aria-selected="false">Experience</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link text-secondary" id="education-tab" data-bs-toggle="tab" data-bs-target="#education" type="button" role="tab" aria-controls="education" aria-selected="false">Education</button>
+                            </li>
+                            <li class="nav-item" role="presentation"><button class="nav-link text-secondary" type="button">Awards</button></li>
+                            <li class="nav-item" role="presentation"><button class="nav-link text-secondary" type="button">Insurances</button></li>
+                            <li class="nav-item" role="presentation"><button class="nav-link text-secondary" type="button">Clinics</button></li>
+                            <li class="nav-item" role="presentation"><button class="nav-link text-secondary" type="button">Business Hours</button></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card-body p-4 p-md-5 tab-content">
+                      <div class="tab-pane fade show active" id="basic-details" role="tabpanel" aria-labelledby="basic-tab">
+
+    <h4 class="fw-bold mb-4">Profile</h4>
+    <div class="d-flex align-items-center mb-5">
+        <div class="profile-image-box border p-3 rounded-3 me-4 text-center">
+            <i class="fas fa-image fa-2x text-muted mb-2" id="fileIconProfile"></i> 
+        </div>
+        <div>
+            <h6 class="fw-bold mb-1">Profile Image</h6>
+            <div class="d-flex gap-3">
+                <button class="small btn btn-primary" id="uploadNewBtnProfile" type="button">Upload New</button>
+                <button class="small btn text-danger" id="removeBtnProfile" type="button">Remove</button>
+            </div>
+            <p class="small text-muted mb-0" id="fileInfoProfile">Your image should Below 4 MB. Accepted format (jpg,png,svg)</p>
+        </div>
+    </div>
+
+    <h4 class="fw-bold mb-4">Information</h4>
+<form class="myForm border p-4 rounded-3"   novalidate>
+    <div class="row g-3 mb-4">
+        
+        <div class="col-md-4">
+            <label for="firstName" class="form-label small fw-bold">First Name *</label>
+            <input type="text" oninput="validateField(this, 'fName')" class="fName form-control form-control-sm" id="firstName">
+            <div class="invalid-feedback fName-feedback"></div>
+        </div>
+        
+        <div class="col-md-4">
+            <label for="lastName" class="form-label small fw-bold">Last Name *</label>
+            <input type="text" oninput="validateField(this, 'lName')" class="lName form-control form-control-sm" id="lastName">
+            <div class="invalid-feedback lName-feedback"></div>
+        </div>
+        
+        <div class="col-md-4">
+            <label for="displayName" class="form-label small fw-bold">Display Name *</label>
+            <input type="text" class="form-control form-control-sm" id="displayName">
+        </div>
+    </div>
+    
+    <div class="row g-3 mb-4">
+        
+        <div class="col-md-4">
+            <label for="designation" class="form-label small fw-bold">Designation *</label>
+            <input type="text" class="form-control form-control-sm" id="designation">
+        </div>
+        
+        <div class="col-md-4">
+            <label for="phone" class="form-label small fw-bold">Phone Number *</label>
+            <input type="tel" oninput="validateField(this, 'phone')" class="phone form-control form-control-sm" id="phone">
+            <div class="invalid-feedback phone-feedback"></div>
+        </div>
+        
+        <div class="col-md-4">
+            <label for="email" class="form-label small fw-bold">Email Address *</label>
+            <input type="email" oninput="validateField(this, 'email')" class="email form-control form-control-sm" id="email">
+            <div class="invalid-feedback email-feedback"></div>
+        </div>
+    </div>
+
+    <div class="mb-3">
+    <label for="known-languages-input" class="form-label required-label">Known Languages *</label>
+    <div class="known-languages-wrapper">
+        <input type="text" 
+               id="known-languages-input" 
+               class="form-control" 
+               value="English,German,Portuguese" 
+               data-role="tagsinput" 
+               placeholder="Add a tag"
+        >
+        <button class="btn btn-link btn-save">Save</button>
+    </div>
+</div>
+    
+    <button type="submit" class="btn btn-primary mt-3">Save Changes</button>
+</form>
+
+
+
+
+    
+    <input type="file" id="fileInputProfile" style="display: none;" accept=".jpg, .png, .svg">
+
+    <h4 class="fw-bold mt-2 mb-4">Memberships</h4>
+    <div id="membershipContainer">
+        <div class="membership-item border rounded-3 p-3 mb-3">
+            <div class="row g-3">
+                <div class="col-md-5">
+                    <label for="title1" class="form-label small fw-bold">Title *</label>
+                    <input type="text" class="form-control form-control-sm title-input" placeholder="Add Title">
+                </div>
+                <div class="col-md-5">
+                    <label for="about1" class="form-label small fw-bold">About Membership *</label>
+                    <input type="text" class="form-control form-control-sm about-input">
+                </div>
+                <div class="col-md-2 d-flex align-items-end justify-content-end">
+                    <button type="button" class="btn btn-outline-danger btn-sm delete-btn">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-end align-items-center mt-4">
+        <button type="button" class="btn btn-sm btn-outline-primary me-3" id="addNewMembershipBtn">Add New</button>
+        <button type="button" class="btn btn-secondary me-2">Cancel</button>
+        <button type="submit" class="btn btn-success">Save Changes</button>
+    </div>
+
+</div>
+                        <div class="tab-pane fade" id="education" role="tabpanel" aria-labelledby="education-tab">
+                            
+                            <div class="d-flex justify-content-between align-items-center mb-4 ">
+                                <h4 class="fw-bold mb-0">Education</h4>
+                                <button type="button" class="btn btn-primary btn-sm">Add New Education</button>
+                            </div>
+                            
+                            <div class="education-item border rounded-3 p-4 mb-3">
+                                <div class="d-flex justify-content-between align-items-center mb-4 border-bottom w-100 pb-2">
+                                    <h5 class="fw-bold mb-0">Education</h5>
+                                    <div>
+                                        <a href="#" class="text-danger text-decoration-none small me-2">Delete</a>
+                                        <button class="btn btn-link text-dark p-0" type="button" data-bs-toggle="collapse" data-bs-target="#educationForm1" aria-expanded="true" aria-controls="educationForm1">
+                                            <i class="fas fa-chevron-up"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+            <div class="collapse show" id="educationForm1">
+    <div class="d-flex align-items-center mb-4">
+        <div class="profile-image-box border p-3 rounded-3 me-4 text-center">
+            <i class="fas fa-file-alt fa-2x text-muted mb-2" id="fileIconEdu1"></i> 
+        </div>
+        <div>
+            <h6 class="fw-bold mb-1">Logo</h6>
+            <div class="d-flex gap-3">
+                <button class="btn small btn-primary" id="uploadNewBtnEdu1" type="button">Upload New</button>
+                <button class="btn small text-danger" id="removeBtnEdu1" type="button">Remove</button>
+            </div>
+            <p class="small text-muted mb-0" id="fileInfoEdu1">Your image should Below 4 MB, Accepted format jpg,Png,Svg</p>
+        </div>
+    </div>
+    
+    <input type="file" id="fileInputEdu1" style="display: none;" accept=".jpg, .png, .svg">
+    
+</div>
+                            </div>
+
+                            <div class="education-item border rounded-3 p-4 mb-3">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <h5 class="fw-bold mb-0">Cambridge (MBBS)</h5>
+                                    <div>
+                                        <button href="#" class="btn text-danger text-decoration-none small me-2">Delete</button>
+                                        <button class="btn btn-link text-dark p-0" >
+                                            <i class="fas fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="collapse" id="educationForm2">
+                                    <p class="text-muted small mt-2 mb-0">Additional details for this entry.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex justify-content-end mt-5">
+                                <button type="button" class="btn btn-secondary me-2">Cancel</button>
+                                <button type="submit" class="btn btn-success">Save Changes</button>
+                            </div>
+                            
+                        </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer class="bg-light pt-5 pb-0">
+    <div class="container">
+        <div class="row pb-4">
+            
+            <div class="col-6 col-md-4 col-lg-2 mb-4">
+                <h6 class="fw-bold mb-3 text-dark">Company</h6>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">About</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Features</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Works</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Careers</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Locations</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-2 mb-4">
+                <h6 class="fw-bold mb-3 text-dark">Treatments</h6>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Dental</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Cardiac</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Spinal Cord</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Hair Growth</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Anemia & Disorder</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-2 mb-4">
+                <h6 class="fw-bold mb-3 text-dark">Specialties</h6>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Transplant</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Cardiologist</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Oncology</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Pediatrics</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Gynaecology</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 mb-4">
+                <h6 class="fw-bold mb-3 text-dark">Utilites</h6>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Pricing</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Contact</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Request A Quote</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Premium Membership</a></li>
+                    <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Integrations</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-12 col-md-8 col-lg-4 mb-4">
+                
+                <h6 class="fw-bold mb-3 text-dark">Newsletter</h6>
+                <p class="small text-muted mb-3">Subscribe & Stay Updated from the Doccure</p>
+                <div class="input-group mb-4 ">
+                    <input type="email" class="p-1 form-control" placeholder="Enter Email Address" aria-label="Enter Email Address">
+                    <button class="me-1 btn btn-info text-white" type="button" id="button-addon2"> <span><i class="fa-brands fa-twitter me-2 "></i></span> Send</button>
+                </div>
+                
+                <h6 class="fw-bold mb-3 text-dark">Connect With Us</h6>
+                <div class="d-flex social-icons">
+                    <a href="#" class="btn btn-outline-dark  rounded-circle me-2  d-flex justify-content-center align-items-center p-2" ><i class="fab fa-facebook-f text-secondary"></i></a>
+                    <a href="#" class="btn btn-outline-dark  rounded-circle me-2  d-flex justify-content-center align-items-center p-2" ><i class="fab fa-twitter text-secondary"></i></a>
+                    <a href="#" class="btn btn-outline-dark  rounded-circle me-2  d-flex justify-content-center align-items-center p-2" ><i class="fab fa-instagram text-secondary"></i></a>
+                    <a href="#" class="btn btn-outline-dark  rounded-circle me-2  d-flex justify-content-center align-items-center p-2" ><i class="fab fa-linkedin-in text-secondary"></i></a>
+                    <a href="#" class="btn btn-outline-dark  rounded-circle me-2  d-flex justify-content-center align-items-center p-2" ><i class="fab fa-pinterest-p text-secondary"></i></a>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="bg-info-subtle mt-4 pt-3 pb-3"> 
+        <div class="container d-flex justify-content-between align-items-center flex-wrap">
+            <p class="text-muted mb-0">Copyright © 2025 Doccure. All Rights Reserved</p>
+            <div class="d-flex flex-wrap  text-muted align-items-center">
+                <span class="me-3">Legal Notice <i class="fa-solid fa-circle-dot text-primary m-2"></i>  Privacy Policy <i class="fa-solid fa-circle-dot text-primary m-2"></i> Refund Policy <i class="fa-solid fa-circle-dot text-primary m-2"></i></span>
+            </div>
+            <div>
+            <img src="imges/overview-img/visa (2).svg" alt="Payment Methods" class="img-fluid" >
+            <img src="imges/overview-img/visa.svg" alt="Payment Methods" class="img-fluid" >
+            <img src="imges/overview-img/visa3.svg" alt="Payment Methods" class="img-fluid" >
+            <img src="imges/overview-img/visa4.svg" alt="Payment Methods" class="img-fluid" >
+            <img src="imges/overview-img/visa5.svg" alt="Payment Methods" class="img-fluid" >
+            <img src="imges/overview-img/visa6.svg" alt="Payment Methods" class="img-fluid" >
+
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+    <script src="js/bootstrap.bundle.js"></script>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> 
+    
+    <script src="js/bootstrap.bundle.js"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-tagsinput/0.8.0/bootstrap-tagsinput.min.js"></script>
+    
+    <script src="js/setting.js"></script>
+  </body>
+</html>

@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Titillium Web", sans-serif;
+  font-family: "Titillium Web", sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+/* global */
+.text-main {
+  color: #1d395c;
+}
+
+.fs-40 {
+  font-size: 50px;
+}
+/* custom css */
+.hero-page {
+  background-image: url(../imges/home-img/hero-imge.png) !important;
+  /* height: 100vh; */
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 90%;
+  /* background-position: center center; */
+    margin: auto;
+  background-position: right;
+  /* position: fixed; */
+  height: 90vh;
+  top: 10%;
+  right: 10%;
+
+  /* overflow: hidden; */
+}
+
+.hero-num {
+  width: 50px;
+  height: 50px;
+  border: solid white 4px;
+  border-radius: 50%;
+  text-align: center;
+}
+.hero-num2 {
+  width: 50px;
+  height: 50px;
+  border: solid rgb(27, 43, 184) 4px;
+  border-radius: 50%;
+  text-align: center;
+}
+
+.hero-footer {
+  margin-top: 25%;
+}
+
+.animation-sec {
+  left:60%;
+  top: 40%;
+  animation: heroAnimatiom 2.5s ease-in-out infinite;
+  pointer-events:auto;
+}
+.animation-sec-1{
+  pointer-events:auto;
+
+    left: 80%;
+    top: 60%;
+    animation: heroAnimatiom 2.5s ease-in-out infinite;
+
+}
+.animation-sec-1 img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+
+
+.animation-sec-2{
+  pointer-events:auto;
+    background-color: red ;
+    /* width: 100%; */
+    left: 70%;
+    top: 99%;
+    animation: heroAnimatiom 2.5s ease-in-out infinite;
+
+}
+
+.animation-sec-2 img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+@keyframes heroAnimatiom{
+    0%{
+        transform: translateY(0)
+
+    }
+    50%{
+        transform: translateY(-20px)
+
+    }
+    100%{
+        transform: translateY(0px)
+
+    }
+}
+
+
+/* hero-page-end */
+
+
+
+
+
+
+
+
+
+   /* firstpage-start */
+.first-page-icon{
+    width: 80px;
+    height: 80px;
+    background-color:rgba(202, 202, 202, 0.5)   ;
+    border-radius: 50%;
+    color: #d80048;
+    
+}
+
+
+
+@keyframes spin-y {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+.first-page-box:hover img{
+    background-color: white;
+    animation: spin-y 0.5s linear alternate;
+    /* transform: rotate3d(90deg); */
+}
+
+
+.first-page-box:hover {
+    background-color:rgba(24, 87, 180, 0.1) ;
+}
+
+   /* first-page-end */
+
+
+
+   /* second-page-s */
+   .second-page-icon{
+    width: 90px;
+    height: 90px;
+    background-color:rgba(31, 96, 235, 0.5)   ;
+    border-radius: 50%;
+    color: #006eff;
+    
+}
+
+
+
+.second-page-box:hover i{
+    background-color:#006eff;
+    animation: spin-y 0.5s linear alternate;
+    color: white;
+    /* transform: rotate3d(90deg); */
+}
+
+
+.second-page-box:hover {
+    background-color:rgba(24, 87, 180, 0.1) ;
+}
+
+   /* second-page-end */
+
+
+   /* best-doctor-start */
+   /* .card:  img{} */
+
+   .card-img-layer-1{
+    position: absolute;
+    width: 0%;
+    top: 0;
+    bottom: 0;
+    background-color:rgba(221, 221, 221, 0.3);
+    opacity: 0;
+    transition: 0.3s;
+   }
+
+   .card-img:hover  .card-img-layer-1{
+    opacity: 1;
+    width: 100%;
+    
+   }
+   /* best-doctor-end */
+
+
+   /* pricing plan- start  */
+.Pricing-Plan-card{
+transition: 0.5s;
+
+}
+   .Pricing-Plan-card:hover  {
+    background-color: rgb(15, 140, 243) !important;
+    color: white;
+
+
+   }
+
+    @keyframes iconRotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform:rotate(90deg);
+    } 
+}
+   .Pricing-Plan-i{
+    position: relative;
+    z-index: 99;
+    padding: 4%;
+  }
+   .Pricing-Plan-i::after{
+    /* z-index: -1; */
+    content:'';
+    z-index: -1;
+
+    display: inline-block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: white !important;
+    width: 100%;
+    height: 80%;
+    border-radius: 10%;
+
+
+   }
+   .Pricing-Plan-card:hover .Pricing-Plan-i:after {
+    animation: iconRotate 0.5s ease-in-out both; 
+}
+
+
+.check-box{
+font-size: 7px;
+padding: 2%;
+}
+
+   /* pricing -paln -end */
+
+
+
+   /* partener logo  start */
+   .partner-logo-card{
+    animation: Partenerlogo 2s linear both;
+
+   }
+
+   @keyframes Partenerlogo {
+    
+     0% {
+        transform: translateX(50PX);
+    }
+    50% {
+        transform:translateX(-100%);
+    }
+
+    100% {
+        transform:translateX(0);
+    }
+   }
+   /* partener logo end  */
+
+
+
+   #scrollBtn {
+  position: fixed; 
+  bottom: 30px; 
+  right: 30px; 
+
+  opacity: 0; 
+}
+#scrollBtn.show {
+  opacity: 1; 
+}
